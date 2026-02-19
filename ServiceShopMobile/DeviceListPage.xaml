@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ServiceShopMobile.DeviceListPage"
+             Title="DeviceListPage">
+    <Grid RowDefinitions="Auto, *" Padding="10">
+        
+     
+    <Button Text="Create Device"
+            Clicked="OnCreateDeviceClicked"
+            FontSize="Medium"
+            VerticalOptions="Center"/>
+    
+    
+        <ListView Grid.Row="1" x:Name="DevicesList">
+            <ListView.ItemTemplate>
+                
+                <DataTemplate>
+                    <ViewCell>
+                        <StackLayout Orientation="Horizontal" Padding="10">
+                            <Label Text="{Binding ModelName}" 
+                                   FontSize="Medium" 
+                                   VerticalOptions="Center"/>
+                            <Label Text=" | " FontSize="Medium"/>
+                            <Label Text="{Binding SerialNumber}" 
+                                   FontSize="Medium" 
+                                   VerticalOptions="Center"/>
+                            <Label Text=" | " FontSize="Medium"/>
+                            <Label Text="{Binding Category.Name}" 
+                                   FontSize="Medium" 
+                                   VerticalOptions="Center"/>
+
+                            <Button Text="Details" 
+                                    FontSize="Small" 
+                                    VerticalOptions="End"
+                                    Clicked="OnDetailsClicked"/>
+                        </StackLayout>
+                    </ViewCell>
+                </DataTemplate>
+                
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+    
+    
+</ContentPage>

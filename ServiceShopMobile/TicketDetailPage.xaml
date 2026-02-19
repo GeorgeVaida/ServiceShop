@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ServiceShopMobile.TicketDetailPage"
+             Title="TicketDetailPage">
+    <VerticalStackLayout Padding="20" Spacing="20">
+<!-- DEVICE PICKER -->
+        <Label x:Name="DeviceNameLabel"  
+               Text="Device: " 
+               FontAttributes="Bold" />
+        <Picker x:Name="DevicePicker" 
+                Title="Choose a Device"
+                ItemDisplayBinding="{Binding ModelName}"
+                IsVisible="False"/>
+        
+<!-- TICKET STATUS-->
+        <Label Text="Status" FontAttributes="Bold" />
+        <Picker x:Name="StatusPicker">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>Open</x:String>
+                    <x:String>Ready for Pickup</x:String>
+                    <x:String>Closed</x:String>
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+
+        <Label x:Name="DateLabel" FontSize="Small"/>
+
+<!-- SERVICES CHECKBOX -->
+        <Label x:Name="ServicesLabel" Text="Services"/>
+        <CollectionView x:Name="ServicesCollection" HeightRequest="200">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <HorizontalStackLayout Padding="10">
+                        <CheckBox IsChecked="{Binding IsSelected}" VerticalOptions="Center"/>
+                        <Label Text="{Binding Name}" FontSize="Medium" VerticalOptions="Center"/>
+                        <Label Text=" | " FontSize="Medium"/>
+                        <Label Text="{Binding Price}" FontSize="Medium" VerticalOptions="Center"/>
+                    </HorizontalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+
+        <!-- ACTION -->
+        <Button x:Name="SaveBtn"
+                Text="Save Ticket" 
+                Clicked="OnSaveClicked" 
+                BackgroundColor="Green"
+                />
+
+        <Button x:Name="DeleteBtn" 
+                Text="Delete Ticket" 
+                Clicked="OnDeleteClicked" 
+                BackgroundColor="Red"
+               />
+
+        </VerticalStackLayout>
+</ContentPage>

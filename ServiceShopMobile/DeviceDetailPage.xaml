@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ServiceShopMobile.DeviceDetailPage"
+             Title="DeviceDetailPage">
+    <VerticalStackLayout>
+        <Label Text="Model Name:" 
+               FontSize="Large" 
+               VerticalOptions="Center"/>
+        <Entry x:Name="ModelEntry"/>
+        
+        <Label Text="SerialNumber"
+                FontSize="Medium" 
+                VerticalOptions="Center"/>
+        <Entry x:Name="SerialNumberEntry"/>
+        
+        
+<!-- Category picker -->
+        <Label Text="Category:"
+                FontSize="Medium"
+                VerticalOptions="Center"/>
+        <Picker x:Name="CategoryPicker"
+                Title="Select Category"
+                ItemDisplayBinding="{Binding Name}"
+                VerticalOptions="Center"/>
+       
+        
+<!-- Customer picker -->
+        <Label x:Name="CustomerLabel"
+                Text="Owner:"
+                FontSize="Medium"
+                VerticalOptions="Center"
+                IsVisible="False"/>
+        <Picker x:Name="CustomerPicker"
+                Title="Select Owner"
+                ItemDisplayBinding="{Binding Name}"
+                VerticalOptions="Center"
+                IsVisible="False"/>
+
+
+<!-- Actions -->
+        <Button Text="Save Device" 
+                Clicked="OnSaveClicked"
+                FontSize="Small" 
+                BackgroundColor="Green"
+                VerticalOptions="Center" />
+
+        <Button x:Name="DeleteBtn"
+                Text="Delete"
+                Clicked="OnDeleteClicked"
+                FontSize="Small"
+                BackgroundColor="Red"
+                VerticalOptions="Center"
+                IsVisible="False"/>
+    </VerticalStackLayout>
+</ContentPage>

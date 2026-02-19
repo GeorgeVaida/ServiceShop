@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="ServiceShopMobile.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:ServiceShopMobile"
+    Title="ServiceShopMobile">
+
+    <ShellContent Title="Login" ContentTemplate="{DataTemplate local:LoginPage}"/>
+    <TabBar>
+        <ShellContent Title="Services" ContentTemplate="{DataTemplate local:ServicesPage}" />
+        <ShellContent Title="Devices" ContentTemplate="{DataTemplate local:DeviceListPage}" />
+        <ShellContent Title="Tickets" ContentTemplate="{DataTemplate local:TicketListPage}" Route="TicketsPage" />
+        
+    </TabBar>
+    
+</Shell>

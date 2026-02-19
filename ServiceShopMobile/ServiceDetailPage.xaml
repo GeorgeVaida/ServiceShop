@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ServiceShopMobile.ServiceDetailPage"
+             Title="ServiceDetailPage">
+    <VerticalStackLayout Padding="10">
+        <!-- NAME -->
+        <Label Text="Service Name:"
+           FontSize="Medium"
+           VerticalOptions="Center"/>
+        <Entry x:Name="ServiceNameEntry"/>
+
+
+        <!-- PRICE -->
+        <Label Text="Price"
+            FontSize="Medium"
+            VerticalOptions="Center"/>
+        <Entry x:Name="PriceEntry"
+               Keyboard="Numeric"/>
+
+
+        <!-- ACTION -->
+        <Button Text="Save" 
+            Clicked="OnSaveClicked"
+            FontSize="Small" 
+            BackgroundColor="Green"
+            VerticalOptions="Center" />
+
+        <Button x:Name="DeleteBtn"
+            Text="Delete"
+            Clicked="OnDeleteClicked"
+            FontSize="Small"
+            BackgroundColor="Red"
+            VerticalOptions="Center"/>
+    </VerticalStackLayout>
+</ContentPage>

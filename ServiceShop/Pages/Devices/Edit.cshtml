@@ -1,0 +1,55 @@
+﻿@page
+@model ServiceShop.Pages.Devices.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Device</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Device.ID" />
+
+            @* NAME *@
+            <div class="form-group">
+                <label asp-for="Device.ModelName" class="control-label"></label>
+                <input asp-for="Device.ModelName" class="form-control" />
+                <span asp-validation-for="Device.ModelName" class="text-danger"></span>
+            </div>
+
+            @* SERIAL NUM *@
+            <div class="form-group">
+                <label asp-for="Device.SerialNumber" class="control-label"></label>
+                <input asp-for="Device.SerialNumber" class="form-control" />
+                <span asp-validation-for="Device.SerialNumber" class="text-danger"></span>
+            </div>
+
+            @* CATEGORY *@
+            <div class="form-group">
+                <label asp-for="Device.CategoryID" class="control-label">Category</label>
+                <select asp-for="Device.CategoryID" class="form-control" asp-items="ViewBag.Categorybag">
+                    
+                </select>
+                <span asp-validation-for="Device.CategoryID" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

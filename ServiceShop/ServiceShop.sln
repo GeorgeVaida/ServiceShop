@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceShop", "ServiceShop.csproj", "{C9C09D3D-93DA-4913-98E5-22099AA080E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceShopMobile", "..\ServiceShopMobile\ServiceShopMobile.csproj", "{43163B4E-F474-40D7-AA0D-FE742A10EEC8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9C09D3D-93DA-4913-98E5-22099AA080E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9C09D3D-93DA-4913-98E5-22099AA080E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9C09D3D-93DA-4913-98E5-22099AA080E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9C09D3D-93DA-4913-98E5-22099AA080E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43163B4E-F474-40D7-AA0D-FE742A10EEC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43163B4E-F474-40D7-AA0D-FE742A10EEC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43163B4E-F474-40D7-AA0D-FE742A10EEC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43163B4E-F474-40D7-AA0D-FE742A10EEC8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A7200122-C69A-421E-AEAD-8823E8ED4369}
+	EndGlobalSection
+EndGlobal

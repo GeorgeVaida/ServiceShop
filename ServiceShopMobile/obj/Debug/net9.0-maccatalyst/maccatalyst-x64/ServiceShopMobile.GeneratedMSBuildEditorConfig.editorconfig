@@ -1,0 +1,91 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ServiceShopMobile
+build_property.ProjectDir = C:\Users\George\Desktop\Medii programare\ServiceShopMobile\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/DeviceDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.DeviceDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = DeviceDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = DeviceDetailPage.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/DeviceListPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.DeviceListPage.xaml
+build_metadata.AdditionalFiles.TargetPath = DeviceListPage.xaml
+build_metadata.AdditionalFiles.RelativePath = DeviceListPage.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/LoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.LoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = LoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = LoginPage.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/ServiceDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.ServiceDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = ServiceDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = ServiceDetailPage.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/ServicesPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.ServicesPage.xaml
+build_metadata.AdditionalFiles.TargetPath = ServicesPage.xaml
+build_metadata.AdditionalFiles.RelativePath = ServicesPage.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/TicketDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.TicketDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = TicketDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = TicketDetailPage.xaml
+
+[C:/Users/George/Desktop/Medii programare/ServiceShopMobile/TicketListPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = ServiceShopMobile.TicketListPage.xaml
+build_metadata.AdditionalFiles.TargetPath = TicketListPage.xaml
+build_metadata.AdditionalFiles.RelativePath = TicketListPage.xaml

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ServiceShopMobile.TicketListPage"
+             Title="TicketListPage">
+    
+    <Grid RowDefinitions="Auto, *" Padding="10">
+        <Button x:Name="CreateBtn"
+                Text="Create Ticket"
+                Clicked="OnCreatetClicked"
+                FontSize="Medium"
+                VerticalOptions="Center"
+                />
+        <ListView Grid.Row="1" x:Name="TicketList">
+            <ListView.ItemTemplate>
+
+                <DataTemplate>
+                    <ViewCell>
+                        <StackLayout Orientation="Horizontal" Padding="10">
+                            <Label Text="{Binding Status}" 
+                               FontSize="Medium" 
+                               VerticalOptions="Center"/>
+                            <Label Text=" | " FontSize="Medium"/>
+                            <Label Text="{Binding Device.ModelName}" 
+                               FontSize="Medium" 
+                               VerticalOptions="Center"/>
+                            <Button x:Name="DetailsBtn"
+                                    Text="Details" 
+                                    FontSize="Small" 
+                                    VerticalOptions="End"
+                                    Clicked="OnDetailsClicked"/>
+                        </StackLayout>
+                    </ViewCell>
+                </DataTemplate>
+
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+    
+</ContentPage>
